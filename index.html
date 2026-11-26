@@ -91,6 +91,22 @@
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
   .chip{font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 
+  /* network */
+  .net-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:8px}
+  .nest{border-radius:18px;padding:22px 22px 22px;position:relative}
+  .nest-label{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;font-size:17px;margin-bottom:4px}
+  .nest-sub{font-size:13.5px;margin-bottom:16px}
+  .n1{background:var(--ink);color:#EDEBE8}.n1 .nest-sub{color:#B9B5B0}
+  .n2{background:var(--coral);color:#fff}.n2 .nest-sub{color:rgba(255,255,255,.85)}
+  .n3{background:#fff;color:var(--ink);margin-bottom:0}.n3 .nest-sub{color:var(--ink-2);margin-bottom:0}
+  .nest a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .links{display:grid;gap:16px;margin-top:28px}
+  .link-card{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;text-decoration:none;transition:border-color .15s}
+  .link-card:hover{border-color:var(--coral)}
+  .link-card h3{font-size:18px;margin-bottom:4px}
+  .link-card p{font-size:14.5px;color:var(--ink-2)}
+  .link-card .arrow{color:var(--coral-dark);font-weight:700;font-size:20px;flex-shrink:0}
+
   /* team */
   .team{background:var(--white);border-top:1px solid var(--line)}
   .people{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
@@ -119,7 +135,7 @@
 
   @media (max-width:860px){
     section{padding:64px 0}
-    .hero .wrap,.about-grid,.featured,.people,.contact .wrap,.cards{grid-template-columns:1fr}
+    .hero .wrap,.about-grid,.featured,.people,.contact .wrap,.cards,.net-grid{grid-template-columns:1fr}
     .cards .card,.cards .card:nth-child(4),.cards .card:nth-child(5){grid-column:auto}
     .hero-art{display:none}
     .featured .panel{border-left:0;border-top:1px solid #33363d}
@@ -141,6 +157,7 @@
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#rede">Rede</a></li>
       <li><a href="#socios">Sócios</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -205,7 +222,7 @@
       <div class="info">
         <span class="tag">Projeto em destaque</span>
         <h3>Mobilab — Observatório de Mobilidade Urbana do DF</h3>
-        <p class="sub">Finatec · financiamento da Secretaria de Ciência, Tecnologia e Inovação do DF (SECTI-DF) · 2025</p>
+        <p class="sub">Citilab/Finatec · financiamento da Secretaria de Ciência, Tecnologia e Inovação do DF (SECTI-DF) · 2025</p>
         <p>Plataforma de dados, análises e soluções sobre mobilidade urbana e qualidade do ar no Distrito Federal. Os sócios da DataCivis integraram a equipe técnica do projeto: Augusto Brasil como coordenador e Neantro Saavedra Rivano no desenvolvimento.</p>
         <ul>
           <li>Ferramenta de cálculo do inventário de consumo de energia e de emissões atmosféricas da frota veicular do DF</li>
@@ -249,6 +266,38 @@
   </div>
 </section>
 
+<section class="services" id="rede">
+  <div class="wrap net-grid">
+    <div>
+      <div class="eyebrow">Rede institucional</div>
+      <h2>Citilab e Finatec</h2>
+      <p class="lead">A DataCivis atua em estreita relação com o Citilab, o Laboratório de Cidades Sustentáveis do Futuro, que funciona na Finatec, a fundação de apoio da Universidade de Brasília. Neantro Saavedra Rivano é coordenador do Citilab e Augusto Brasil é membro. O Mobilab também está ligado ao Citilab.</p>
+      <div class="links">
+        <a class="link-card" href="https://citilab.finatec.org.br" target="_blank" rel="noopener">
+          <div><h3>Citilab</h3><p>Laboratório de Cidades Sustentáveis do Futuro: mobilidade urbana, sustentabilidade, inteligência artificial e planejamento urbano.</p></div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://www.finatec.org.br" target="_blank" rel="noopener">
+          <div><h3>Finatec</h3><p>Fundação de Empreendimentos Científicos e Tecnológicos, fundação de apoio à Universidade de Brasília.</p></div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+    <div class="nest n1" aria-label="Finatec abriga o Citilab, ao qual o Mobilab está vinculado">
+      <div class="nest-label">Finatec</div>
+      <div class="nest-sub">Fundação de apoio à Universidade de Brasília</div>
+      <div class="nest n2">
+        <div class="nest-label">Citilab</div>
+        <div class="nest-sub">Laboratório de Cidades Sustentáveis do Futuro · coordenação de Neantro Saavedra Rivano</div>
+        <div class="nest n3">
+          <div class="nest-label">Mobilab</div>
+          <div class="nest-sub">Observatório de Mobilidade Urbana do DF</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="team" id="socios">
   <div class="wrap">
     <div class="eyebrow">Equipe</div>
@@ -263,6 +312,7 @@
         <p>Professor Emérito da Universidade de Tsukuba (Japão) e professor colaborador da Universidade de Brasília. Atua em economia da inovação, desenvolvimento, políticas públicas e modelos matemáticos de simulação, aliando a experiência acadêmica internacional ao desenvolvimento de ferramentas de cálculo, plataformas de dados e capacitação em IA aplicada.</p>
         <ul>
           <li><strong>Formação:</strong> Ph.D. em Economia (Columbia University); Doutorado em Matemática (Université Paris-Sud)</li>
+          <li><strong>Citilab:</strong> coordenador</li>
           <li><strong>Destaques:</strong> consultor do Grupo Banco Mundial; Fellow da World Academy of Art and Science</li>
           <li><strong>No Mobilab:</strong> desenvolvimento da ferramenta de cálculo do inventário e das bases de dados</li>
           <li><strong>Idiomas:</strong> espanhol, português, inglês e francês</li>
@@ -277,6 +327,7 @@
         <ul>
           <li><strong>Formação:</strong> Doutorado em Engenharia Mecânica (Instituto Superior Técnico, Lisboa); dois pós-doutorados (IST e UFPA)</li>
           <li><strong>Destaques:</strong> mais de 1.000 citações (Google Scholar); projetos financiados por CNPq, FINEP, FAP-DF e GDF</li>
+          <li><strong>Citilab:</strong> membro</li>
           <li><strong>No Mobilab:</strong> coordenação do projeto</li>
           <li><strong>Na DataCivis:</strong> frentes de energia, mobilidade e sustentabilidade</li>
         </ul>
